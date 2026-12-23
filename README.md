@@ -1,6 +1,4 @@
-# Sistem Pengolahan Nilai Mahasiswa (Java)
-
-Proyek akhir mata kuliah **Pengantar Pemrograman** (Program Studi Informatika, Universitas Bengkulu — Kelompok 15).
+# Sistem Pengolahan Nilai Mahasiswa
 
 ## Struktur Berkas
 - `NilaiMahasiswa.java` — Titik masuk program utama (`main`)
@@ -9,7 +7,7 @@ Proyek akhir mata kuliah **Pengantar Pemrograman** (Program Studi Informatika, U
 - `MenuMahasiswa.java` — Alur navigasi menu utama dan fitur pengolahan data
 - `TampilanMahasiswa.java` — Format tampilan tabel nilai dan ringkasan
 - `PenyimpananCSV.java` — Penyimpanan dan pembacaan data dari berkas CSV
-- `LaporanProjectPemproKelompok15_fix.pdf` / `.docx` — Laporan proyek
+- `LaporanProjectPemproKelompok15_fix.pdf` — Laporan proyek
 
 ## Cara Menjalankan
 ```bash
